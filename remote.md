@@ -1,0 +1,1 @@
+## Information on Remote Participation for Data Carpentry Genomics and Assessment Hackathon
