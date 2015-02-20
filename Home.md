@@ -10,6 +10,7 @@ Welcome to the genomics-hackathon wiki!
 * [Workshop goals](#goals)
 * [Logistics](#logistics)
 * [Meeting agenda](agenda)
+* [Remote participation](remote)
 * [Participants](participants)
 
 
