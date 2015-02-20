@@ -9,6 +9,7 @@ Welcome to the genomics-hackathon wiki!
 * [Before the workshop](#before)
 * [Workshop goals](#goals)
 * [Logistics](#logistics)
+* [Meeting agenda](agenda)
 * [Participants](participants)
 
 
