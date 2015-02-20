@@ -6,14 +6,17 @@ Welcome to the genomics-hackathon wiki!
 **Times:** 9am - approx 5pm each day  
 **Location:** Cold Spring Harbor Laboratories
 
+* [Before the workshop](#before)
 * [Workshop goals](#goals)
 * [Logistics](#logistics)
 * [Participants](participants)
 
 
-## <a name="goals">Goals of the workshop</a>
+### <a name="before">Before the workshop</a>
+
+### <a name="goals">Goals of the workshop</a>
 
 
 
-## <a name="logistics">Logistical Information</a>
+### <a name="logistics">Logistical Information</a>
 
