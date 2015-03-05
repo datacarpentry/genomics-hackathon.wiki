@@ -29,8 +29,14 @@ The goals of the workshop are to:
 
 All travel should have been booked through SESYNC Travel Services. Please get in touch right away if you have any questions about your travel arrangements.
 
-In order to give people a chance to talk with some of the other participants and get started on conversations about what content should be in a Data Carpentry Genomics workshop, we've set up small groups and ask that before the workshop you have a teleconference meeting with your group to discuss what topics should be covered in a Genomics Data Carpentry. We've started with some ideas in a Google doc. Each group (listed below) will receive an email and a link to a Google doc for editing. We ask that when you get that email, you introduce yourself to each other and set up a time in the next two weeks for a teleconference with your group to discuss your ideas for content. 
+In order to give people a chance to talk with some of the other participants and get started on conversations about what content should be in a Data Carpentry Genomics workshop, we've set up small groups and ask that before the workshop you have a teleconference meeting with your group to discuss what topics should be covered. We've started with some ideas in a Google doc. Each group (listed below) will receive an email and a link to a Google doc for editing. We ask that when you get that email, you introduce yourself to each other and set up a time in the next two weeks for a teleconference with your group to discuss your ideas for content. 
 
+# Introduction groups
+Group 1:
+Group 2:
+Group 3:
+Group 4: 
+Group 5:
 
 
 ### <a name="logistics">Logistical Information</a>
