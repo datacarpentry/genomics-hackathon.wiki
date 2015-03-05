@@ -6,19 +6,35 @@ Welcome to the genomics-hackathon wiki!
 **Times:** 9am - approx 5pm each day  
 **Location:** Cold Spring Harbor Laboratories
 
-* [Before the workshop](#before)
 * [Workshop goals](#goals)
+* [Before the workshop](#before)
 * [Logistics](#logistics)
 * [Meeting agenda](agenda)
-* [Remote participation](remote)
+* [Remote participation](#remote)
 * [Participants](participants)
 
+### <a name="goals">Goals of the workshop</a>
+
+The goals of the workshop are to:
+- Identify the fundamental data management and analysis skills needed to work with genomic data. We will not be able to address particular bioinformatics pipelines, but aim to teach researchers the skills they need to handle files, get started with using bioinformatics tools and analyzing the output.  
+- Determine a set of modules that would address these needs
+- Determine learning objectives for each module
+- Develop assessment to determine if the learning objectives are being met
+- Identify a dataset to be used throughout the workshop, likely a paired set of genomic data and its metadata
+- Develop the teaching materials for that each module with the learning objective and assessment incorporated, using the workshop dataset
+- If all content can't be developed, which is likely, have a clear set of issues for follow-up work on each module
+- Develop an assessment framework for Data Carpentry that the Genomics lessons will also use
 
 ### <a name="before">Before the workshop</a>
 
-### <a name="goals">Goals of the workshop</a>
+All travel should have been booked through SESYNC Travel Services. Please get in touch right away if you have any questions about your travel arrangements.
+
+In order to give people a chance to talk with some of the other participants and get started on conversations about what content should be in a Data Carpentry Genomics workshop, we've set up small groups and ask that before the workshop 
+
+
+
+
 
 
 
 ### <a name="logistics">Logistical Information</a>
-
