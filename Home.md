@@ -10,7 +10,7 @@ Welcome to the genomics-hackathon wiki!
 * [Before the workshop](#before)
 * [Logistics](#logistics)
 * [Meeting agenda](agenda)
-* [Remote participation](#remote)
+* [Remote participation](remote)
 * [Participants](participants)
 
 ### <a name="goals">Goals of the workshop</a>
@@ -29,11 +29,7 @@ The goals of the workshop are to:
 
 All travel should have been booked through SESYNC Travel Services. Please get in touch right away if you have any questions about your travel arrangements.
 
-In order to give people a chance to talk with some of the other participants and get started on conversations about what content should be in a Data Carpentry Genomics workshop, we've set up small groups and ask that before the workshop 
-
-
-
-
+In order to give people a chance to talk with some of the other participants and get started on conversations about what content should be in a Data Carpentry Genomics workshop, we've set up small groups and ask that before the workshop you have a teleconference meeting with your group to discuss what topics should be covered in a Genomics Data Carpentry. We've started with some ideas in a Google doc. Each group (listed below) will receive an email and a link to a Google doc for editing. We ask that when you get that email, you introduce yourself to each other and set up a time in the next two weeks for a teleconference with your group to discuss your ideas for content. 
 
 
 
