@@ -32,11 +32,45 @@ All travel should have been booked through SESYNC Travel Services. Please get in
 In order to give people a chance to talk with some of the other participants and get started on conversations about what content should be in a Data Carpentry Genomics workshop, we've set up small groups and ask that before the workshop you have a teleconference meeting with your group to discuss what topics should be covered. We've started with some ideas in a Google doc. Each group (listed below) will receive an email and a link to a Google doc for editing. We ask that when you get that email, you introduce yourself to each other and set up a time in the next two weeks for a teleconference with your group to discuss your ideas for content. 
 
 # Introduction groups
-Group 1:
-Group 2:
-Group 3:
-Group 4: 
-Group 5:
+
+**Group A:**
+- Shari Ellis
+- Chris Fields
+- Randall Hayes
+- Adina Howe
+- Sarah Stevens
+
+**Group C:**
+- Mary Shelley
+- Chris Hamm
+- Kate Hertweck
+- Blaine Marchant
+- Greg Wilson
+
+**Group T:**
+- Mike Smorul
+- Amanda Charbonneau
+- Bob Freeman
+- Josh Herr
+- Susan Miller
+
+
+**Group G:**
+- Tracy Teal
+- Jon Badalamenti
+- Sheldon McKay
+- Laura Williams
+- Ryan Williams
+
+
+**Group U:**
+- Jason Williams 
+- Andréa Matsunaga
+- Sue McClatchy
+- Jeramia Ory
+- Juan Ugalde
+
+
 
 
 ### <a name="logistics">Logistical Information</a>
