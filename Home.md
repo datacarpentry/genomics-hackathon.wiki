@@ -4,6 +4,7 @@ Welcome to the genomics-hackathon wiki!
 
 **Dates:** March 23 - 25  
 **Times:** 9am - approx 5pm each day  
+<br>Meet in the hotel lobby at 8:30am to get a ride to go over to the lab
 **Location:** Cold Spring Harbor Laboratories
 
 * [Workshop goals](#goals)
