@@ -74,3 +74,7 @@ In order to give people a chance to talk with some of the other participants and
 
 
 ### <a name="logistics">Logistical Information</a>
+
+Participants will all be staying at the same hotel.
+
+Transportation will be provided each day to and from the hotel to CSHL. Meet in the lobby at **8:30am** to go to the workshop. 
