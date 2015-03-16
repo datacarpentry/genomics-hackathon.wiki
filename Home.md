@@ -31,7 +31,7 @@ All travel should have been booked through SESYNC Travel Services. Please get in
 
 In order to give people a chance to talk with some of the other participants and get started on conversations about what content should be in a Data Carpentry Genomics workshop, we've set up small groups and ask that before the workshop you talk with your group to discuss what topics should be covered. We've started with some ideas in a Google doc. Each group (listed below) will receive an email and a link to a Google doc for editing. We ask that when you get that email, you introduce yourself to each other and if you can set up a teleconference with your group to discuss your ideas for content. 
 
-# Introduction groups
+# <a name="groups">Introduction groups</a>
 
 **Group A:**
 - Shari Ellis
