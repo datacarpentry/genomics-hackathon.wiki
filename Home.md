@@ -102,7 +102,7 @@ http://meetings.cshl.edu/syossetlimo/SyossetLimoForm.htm: (516) 364-9681.
 All the information above applies. The hackathon will end Wednesday, March 25th at 2:00PM. Budget at least an hour of travel time back to the JFK/LGA. Since many of your fellow attendees will all be traveling back, you may have a greater chance at rideshare with Syosset limo on the way back. 
 
 
-
+####Hotel Information (getting to campus each day)
 Participants will all be staying at the same hotel.
 
 Transportation will be provided each day to and from the hotel to CSHL. Meet in the lobby at **8:30am** to go to the workshop. 
