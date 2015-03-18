@@ -32,3 +32,11 @@ In addition to the Wendt space we have a few breakout spaces reserved:
 - **DeMatteis Laboratory** (8 on map): 
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Mar:23-24 Conference Room ()<br>
+
+## Additional FYI
+- If you are driving to the hackathon and need parking, contact Jason and he will get you pass. Parking is free, but visitors must park in the hillside campus parking lot which is right next to Wendt. 
+- The campus is relatively open, but avoid wandering through the labs. 
+- Most buildings lock after 7:00PM; we will have an access code for late-night work
+- Smoking is restricted on Campus
+- There is a concurrent meeting going on, so get lunch early. Also, no crashing!
+- We are guests so please be respectful of the campus and our employees and other visitors
