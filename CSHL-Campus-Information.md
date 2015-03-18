@@ -2,7 +2,6 @@
 
 Please find the campus map here: http://www.cshl.edu/campus-a-events/campus-map.html
 
-During the hackathon the following buildings and spaces will be important
 <br>
 ##Base of operations
 **Wendt Laboratory** (29 on map): This is our primary map and is located on "hillside" of the campus. The conference room is right on the level of the parking lot. 
@@ -40,3 +39,4 @@ In addition to the Wendt space we have a few breakout spaces reserved:
 - Smoking is restricted on Campus
 - There is a concurrent meeting going on, so get lunch early. Also, no crashing!
 - We are guests so please be respectful of the campus and our employees and other visitors
+- Any other questions please contact Jason - Williams@cshl.edu
