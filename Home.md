@@ -76,6 +76,33 @@ In order to give people a chance to talk with some of the other participants and
 
 ### <a name="logistics">Logistical Information</a>
 
+####What Participants should bring to CSHL
+
+- Please bring Wi-Fi enabled laptop and charger
+- Dress warmly (NY is cool/cold in March), but the CSHL campus is casual
+- On-campus there are some amenities (small gym, laundromat, dining facilities (with vegetarian   options)/coffee, bar) but there are not generally stores in walking-distance. 
+-  You will be staying off campus. Please bring whatever personal items you think you will need.
+
+####Public Transportation from Recommended Airports
+
+*JFK:* Take a Jamaica-bound Airtrain to Jamaica train station LIRR (Long Island Rail Road). Take the LIRR  (Huntington/Port Jefferson line) to Syosset. Taxis are available and there is also a CSHL shuttle during AM/PM commuting times see below. 
+
+*LGA:* Take a taxi to Jamaica Train Station. Take the LIRR  (Huntington/Port Jefferson line) to Syosset. Taxis are available and there is also a CSHL shuttle during AM/PM commuting times see below. 
+
+AirTrain Info ($5.00 Pay at Jamaica)
+http://www.panynj.gov/airports/jfk-airtrain.html 
+LIRR Schedules (Jamaica to Syosset $15/$12 peak/off-peak, pay at Jamaica) http://www.mta.info/lirr 
+CSHL Meetings Website (Additional travel info and campus to Syosset shuttle schedules)
+http://meetings.cshl.edu/travel.html 
+Travel by Private Car Services:
+This is the most expensive option, but we do have discounted arrangements via Syosset Limo. There is a neuroscience meeting on campus during our event, so maybe you will fortunate enough for them to offer you a rideshare possibility. 
+http://meetings.cshl.edu/syossetlimo/SyossetLimoForm.htm: (516) 364-9681. 
+
+####Booking Return Travel:
+All the information above applies. The hackathon will end Wednesday, March 25th at 2:00PM. Budget at least an hour of travel time back to the JFK/LGA. Since many of your fellow attendees will all be traveling back, you may have a greater chance at rideshare with Syosset limo on the way back. 
+
+
+
 Participants will all be staying at the same hotel.
 
 Transportation will be provided each day to and from the hotel to CSHL. Meet in the lobby at **8:30am** to go to the workshop. 
