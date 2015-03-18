@@ -106,3 +106,11 @@ All the information above applies. The hackathon will end Wednesday, March 25th 
 Participants will all be staying at the same hotel.
 
 Transportation will be provided each day to and from the hotel to CSHL. Meet in the lobby at **8:30am** to go to the workshop. 
+
+####Reimbursement
+1. Save all transportation receipts.
+2. Meals will be reimbursed based on the SESYNC per diem described in their travel policies: http://www.sesync.org/sites/default/files/visitorsInfo/sesync-travel-policies.pdf
+3. Please fill out the form at http://www.sesync.org/sites/default/files/visitorsInfo/ExpenseReimbursementForm.pdf and email or fax it to SESYNC and send original receipts to SESYNC.
+4. You will receive an expense statement which you will need print, sign and mail back to SESYNC for final processing.
+
+Please email travel@sesync.org if you have any travel questions, or see Mary or Mike while onsite
