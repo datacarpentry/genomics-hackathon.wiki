@@ -5,7 +5,7 @@ Please find the campus map here: http://www.cshl.edu/campus-a-events/campus-map.
 During the hackathon the following buildings and spaces will be important
 <br>
 ##Base of operations
-- **Wendt Laboratory** (29 on map): This is our primary map and is located on "hillside" of the campus. The conference room is right on the level of the parking lot. 
+**Wendt Laboratory** (29 on map): This is our primary map and is located on "hillside" of the campus. The conference room is right on the level of the parking lot. 
 
 #### Dining and libations
 All facilities accept cash (ATM in Blackford):
