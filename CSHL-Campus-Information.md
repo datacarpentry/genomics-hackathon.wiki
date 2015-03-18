@@ -2,7 +2,7 @@
 
 Please find the campus map here: http://www.cshl.edu/campus-a-events/campus-map.html
 
-During the hackathon the following buildings a spaces will be important
+During the hackathon the following buildings and spaces will be important
 
 - **Wendt Laboratory** (29 on the map): This is our primary map and is located on "hillside" of the campus. The conference room is right on the level of the parking lot. 
 - **Axinn Laboratory** (1 on the map): Hilside cafe is here - coffee and lunch can available for purchase
