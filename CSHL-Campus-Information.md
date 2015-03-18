@@ -39,5 +39,5 @@ In addition to the Wendt space we have a few breakout spaces reserved:
 - Smoking is restricted on Campus.
 - There is a concurrent meeting going on, so get lunch early. Also, no crashing!
 - We are guests so please be respectful of the campus and our employees and other visitors.
-- Alcohol only permitted in the bar area as served by the on-staff bartenders
+- Alcohol only permitted in the bar area as served by the on-staff bartenders.
 - Any other questions please contact Jason - Williams@cshl.edu
