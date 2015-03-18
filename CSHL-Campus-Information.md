@@ -20,3 +20,9 @@ In addition to the Wendt space we have a few breakout spaces reserved:
 - **McClintock Laboratory** (22 on map): 
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Mar:23-24 Conference Room (Top floor)<br>
+- **Bush Lecture Hall** (4 on map): 
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Mar:23-24 Bush Fireplace (1st floor, small room w/ fireplace)<br>
+- **DeMatteis Laboratory** (8 on map): 
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Mar:23-24 Conference Room ()<br>
