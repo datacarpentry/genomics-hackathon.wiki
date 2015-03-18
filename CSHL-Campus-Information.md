@@ -15,5 +15,5 @@ In addition to the Wendt space we have a few breakout spaces reserved:
 
 - **Carnegie Library** (6 on map): 
 <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Mar:23-24 Rare Book Room (2nd floor)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Mar:23-24 Rare Book Room (2nd floor)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Mar:23 Sibalski Reading Room (2nd floor)
