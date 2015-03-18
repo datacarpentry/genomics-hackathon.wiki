@@ -1,0 +1,15 @@
+## Campus Map
+
+Please find the campus map here: http://www.cshl.edu/campus-a-events/campus-map.html
+
+During the hackathon the following buildings a spaces will be important
+
+**Wendt Laboratory ** (29 on the map): This is our primary map and is located on "hillside" of the campus. The conference room is right on the level of the parking lot. 
+**Axinn Laboratory** (1 on the map): Hilside cafe is here - coffee and lunch can available for purchase
+**Blackford Hall** (3 on the map): This is the larger dining area. Food and buffet are here for breakfast, lunch, and dinner. Coffee Bar, and Bar (after 5:00)PM
+*Dinning times for Blackford* Breakfast: 7:30-9AM; Lunch: 11:30-1:30PM; Dinner: 5:30 - 7:00PM
+** Grace Auditorium ** (12 on map): This is where most cabs and car services will meet you. There is also an ATM and bookstore (with some commissary items) in the basement. 
+
+### Breakout spaces
+In addition to the Wednt space we have a few breakout spaces reserved:
+
