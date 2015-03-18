@@ -8,9 +8,9 @@ Please find the campus map here: http://www.cshl.edu/campus-a-events/campus-map.
 
 #### Dining and libations
 All facilities accept cash (ATM in Blackford):
-- **Axinn Laboratory** (1 on map): Hilside cafe is here - coffee and lunch can available for purchase
-- **Blackford Hall** (3 on map): This is the larger dining area. Food and buffet are here for breakfast, lunch, and dinner. Coffee Bar, and Bar (after 5:00)PM
-*Dinning times for Blackford* Breakfast: 7:30-9AM; Lunch: 11:30-1:30PM; Dinner: 5:30 - 7:00PM
+- **Axinn Laboratory** (1 on map): Hilside cafe is here - coffee and lunch are available for purchase.
+- **Blackford Hall** (3 on map): This is the larger dining area. Food and buffet are here for breakfast, lunch, and dinner. Coffee Bar, and Bar (after 5:00)PM.
+*Dinning times for Blackford* Breakfast: 7:30-9AM; Lunch: 11:30-1:30PM; Dinner: 5:30 - 7:00PM.
 
 #### ATM, Bookstore, Car/Taxi
 - **Grace Auditorium** (12 on map): This is where most cabs and car services will meet you. There is also an ATM and bookstore (with some commissary items) in the basement; railroad and taxi info also available. 
