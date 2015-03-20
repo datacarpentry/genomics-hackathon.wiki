@@ -7,12 +7,16 @@ Welcome to the genomics-hackathon wiki!
 Meet in the hotel lobby at 8:30am to get a ride to go over to the lab<br>
 **Location:** Cold Spring Harbor Laboratory
 
+* [Communication channels](#communication)
 * [Workshop goals](#goals)
 * [Before the workshop](#before)
 * [Logistics](#logistics)
 * [Meeting agenda](agenda)
 * [Remote participation](remote)
 * [Participants](participants)
+
+### <a name="communication">Communication Channels</a>
+Slack channel: https://datacarpentry-ngs.slack.com
 
 ### <a name="goals">Goals of the workshop</a>
 
