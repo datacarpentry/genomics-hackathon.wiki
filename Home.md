@@ -65,6 +65,7 @@ In order to give people a chance to talk with some of the other participants and
 
 
 **Group G (Mclintock):**
+https://docs.google.com/document/d/11V0di6H57qrvDuTrOkujOSpzpUNMQ6DP6YKGAGKc6QA/edit
 - Tracy Teal
 - Jon Badalamenti
 - Sheldon McKay
