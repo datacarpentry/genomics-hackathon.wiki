@@ -48,14 +48,14 @@ In order to give people a chance to talk with some of the other participants and
 - Adina Howe
 - Sarah Stevens
 
-**Group C (DeMatteis):**
+**Group C (Library: Sibalski ):**
 - Mary Shelley
 - Chris Hamm
 - Kate Hertweck
 - Blaine Marchant
 - Greg Wilson
 
-**Group T (Library: Sibalski ):**
+**Group T (Bush):**
 - Mike Smorul
 - Amanda Charbonneau
 - Bob Freeman
