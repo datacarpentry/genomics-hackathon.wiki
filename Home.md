@@ -17,6 +17,7 @@ Meet in the hotel lobby at 8:30am to get a ride to go over to the lab<br>
 
 ### <a name="communication">Communication Channels</a>
 Slack channel: https://datacarpentry-ngs.slack.com
+Etherpad: https://datacarpentry.etherpad.mozilla.org/43
 
 ### <a name="goals">Goals of the workshop</a>
 
