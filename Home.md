@@ -42,6 +42,7 @@ In order to give people a chance to talk with some of the other participants and
 # <a name="groups">Introduction groups</a>
 
 **Group A (Wendt):**
+https://docs.google.com/document/d/1gqJ0OKvHN3HxwHtiIJcp47yEnw6IHNPd10hPksJEXqs/edit
 - Shari Ellis
 - Chris Fields
 - Randall Hayes
