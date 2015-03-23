@@ -41,21 +41,21 @@ In order to give people a chance to talk with some of the other participants and
 
 # <a name="groups">Introduction groups</a>
 
-**Group A:**
+**Group A (Wendt):**
 - Shari Ellis
 - Chris Fields
 - Randall Hayes
 - Adina Howe
 - Sarah Stevens
 
-**Group C:**
+**Group C (DeMatteis):**
 - Mary Shelley
 - Chris Hamm
 - Kate Hertweck
 - Blaine Marchant
 - Greg Wilson
 
-**Group T:**
+**Group T (Library: Sibalski ):**
 - Mike Smorul
 - Amanda Charbonneau
 - Bob Freeman
@@ -64,7 +64,7 @@ In order to give people a chance to talk with some of the other participants and
 - Deb Paul
 
 
-**Group G:**
+**Group G (Mclintock):**
 - Tracy Teal
 - Jon Badalamenti
 - Sheldon McKay
@@ -73,7 +73,7 @@ In order to give people a chance to talk with some of the other participants and
 - Michael Linderman
 
 
-**Group U:**
+**Group U (Library: RareBook) :**
 - Jason Williams 
 - Andréa Matsunaga
 - Sue McClatchy
