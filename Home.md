@@ -76,6 +76,7 @@ https://docs.google.com/document/d/11V0di6H57qrvDuTrOkujOSpzpUNMQ6DP6YKGAGKc6QA/
 
 
 **Group U (Library: RareBook) :**
+https://docs.google.com/document/d/1koDAZZfbu3jVi9NiG5Zul7K9zyZRE-DiFSp3FRHaWuc/edit
 - Jason Williams 
 - Andréa Matsunaga
 - Sue McClatchy
