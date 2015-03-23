@@ -46,3 +46,5 @@ Please introduce yourself!
 * [Ryan Williams](http://ryanjw.github.io/) [@ryanjwtx](https://twitter.com/ryanjwtx): Postdoctoral researcher in Ag. and Biosystems Engineering at Iowa State University.  My work involves determining the interactions within complex microbial communities that affect the environment around us (or in us) using a variety of bioinformatic and statistical tools.
 
 * [Greg Wilson](http://third-bit.com) ([Software Carpentry Foundation](http://software-carpentry.org)): I tell people I teach basic software development skills to scientists and engineers, but these days I mostly wrangle others who are doing the actual teaching.
+
+* [Josh Herr](http://joshuaherr.com) I'm a post-doctoral researcher at Michigan State University.  I teach for software carpentry, data carpentry, and I co-teach the [EDAMAME molecular ecology course](http://edamame-course.org).  I'm interested in microbial ecology of mainly fungi and how they interact with plants.  I'm largely self taught using computational methods and I want to learn how to help others become more computationally efficient.
