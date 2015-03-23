@@ -61,6 +61,7 @@ In order to give people a chance to talk with some of the other participants and
 - Bob Freeman
 - Josh Herr
 - Susan Miller
+- Deb Paul
 
 
 **Group G:**
@@ -69,6 +70,7 @@ In order to give people a chance to talk with some of the other participants and
 - Sheldon McKay
 - Laura Williams
 - Ryan Williams
+- Michael Linderman
 
 
 **Group U:**
