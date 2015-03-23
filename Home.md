@@ -50,6 +50,7 @@ https://docs.google.com/document/d/1gqJ0OKvHN3HxwHtiIJcp47yEnw6IHNPd10hPksJEXqs/
 - Sarah Stevens
 
 **Group C (Library: Sibalski ):**
+https://docs.google.com/document/d/1uKS6JE5yGcvE-7htqjeLuxuXtdbMBd4ibGcVAt0tQPk/edit
 - Mary Shelley
 - Chris Hamm
 - Kate Hertweck
