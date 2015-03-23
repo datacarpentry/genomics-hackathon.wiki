@@ -86,6 +86,29 @@ https://docs.google.com/document/d/1koDAZZfbu3jVi9NiG5Zul7K9zyZRE-DiFSp3FRHaWuc/
 - Juan Ugalde
 
 
+## Monday afternoon breakouts
+
+**Project Setup**
+Wendt 
+
+**Get to know the data**
+Bush
+
+**Cloud HPC**
+DeMattis
+
+**Programming/Scripting**
+McClintock
+
+**Data QC and Alignment**
+Library: Rare Book Room
+
+**Analysis and Viz**
+Library: Sibalski 
+
+**Assessment**
+Wendt
+
 
 
 ### <a name="logistics">Logistical Information</a>
