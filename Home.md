@@ -56,6 +56,7 @@ In order to give people a chance to talk with some of the other participants and
 - Greg Wilson
 
 **Group T (Bush):**
+https://docs.google.com/document/d/1vsNMGZ1KnAeJuLYyuSzAtK2fM8b7qLp9rsJPUlpcdkw/edit?pli=1
 - Mike Smorul
 - Amanda Charbonneau
 - Bob Freeman
