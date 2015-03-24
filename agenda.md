@@ -19,14 +19,14 @@ Subgroups define learning and/or assessment objectives for their module, i.e. In
 
 ### Day 2, Tuesday, March 24
 
-- 9:00 Data set and questions - discussion of what data set to use and the types of questions we’d ask with this dataset
-- 10:00 Lesson template and licensing
-- 10:30 Subgroups, coffee when desired, start developing the lesson outline with the dataset 
+- 9:00 Report back from break out groups
+- 9:45 Discussion of narrative arc and module order
+- 10:30 Coffee
+- 11:00 Data set and questions - discussion of what data set to use and the types of questions we’d ask with this dataset and how to get the data
+- 11:45 Lesson template and licensing
 - 12:00 Lunch
 - 1:00 Presentation by assessment subgroup on assessment framework being developed
-- 1:30 Presentations by subgroups of learning objectives and the questions being addressed in the order they would be presented in a workshop
-- 2:30 coffee
-- 3:00 Subgroups refine objectives and start with content development & assessment
+- 1:30 Subgroups, coffee when desired, start developing the lesson outline with the dataset, content development & assessment
 - 4:30 Subgroups report back on where they’re going to start the next day
 
 ### Day 3, Wednesday, March 25
@@ -35,4 +35,3 @@ Subgroups define learning and/or assessment objectives for their module, i.e. In
 - 12:00 Lunch
 - 1:00 Reports back from subgroups
 - 3:00 Workshop summary and next steps
-
