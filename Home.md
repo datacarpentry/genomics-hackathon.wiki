@@ -86,30 +86,27 @@ https://docs.google.com/document/d/1koDAZZfbu3jVi9NiG5Zul7K9zyZRE-DiFSp3FRHaWuc/
 - Juan Ugalde
 
 
-## Monday afternoon breakouts
+## Tuesday Afternoon Breakouts
 
-**Project Setup**
-Wendt 
-
-**Get to know the data**
-Bush
-
-**Cloud HPC**
-DeMattis
-
-**Programming/Scripting**
-McClintock
-
-**Data QC and Alignment**
-Library: Rare Book Room
-
-**Analysis and Viz**
-Library: Sibalski 
-
-**Assessment**
+**Project Setup/Organization**
+<br>
 Wendt
 
+**Know your data**
+<br>
+DeMattis
 
+**Cloud-genomics**
+<br>
+McClintock
+
+**Wrangling-genomics**
+<br>
+Bush Fireplace
+
+**R-genomics**
+<br>
+Library: Rare book room
 
 ### <a name="logistics">Logistical Information</a>
 
