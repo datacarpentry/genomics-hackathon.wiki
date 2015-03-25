@@ -33,7 +33,7 @@ Subgroups define learning and/or assessment objectives for their module, i.e. In
 
 - 9:00 Logistics of departure
 - 9:15 Reports back from subgroups (anything needed, sticking points) 
-- 10:00 Discussion on when to teach and where
+- 10:00 Discussion on when to teach and where and what cloud resources to use
 - 11:15 Unconference! 
 - 12:00 Lunch
 - 1:00 Put together issues for next steps
