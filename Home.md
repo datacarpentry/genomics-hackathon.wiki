@@ -148,3 +148,11 @@ Transportation will be provided each day to and from the hotel to CSHL. Meet in 
 4. You will receive an expense statement which you will need print, sign and mail back to SESYNC for final processing.
 
 Please email travel@sesync.org if you have any travel questions, or see Mary or Mike while onsite
+
+Potential workshops
+
+- Iowa State or Granel - Adina, Ryan and other local instructor
+- Harvard - Bob, maybe Tracy (July) 
+- iPlant - ISPB and Jon, Adina, July 30-31, Minnesota
+- iPlant - Stoneybrook or CSHL
+- iDigBio - Deb
