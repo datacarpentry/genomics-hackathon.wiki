@@ -158,7 +158,7 @@ Potential workshops
 - iDigBio - Deb
 
 ##Post hackathon survey
-[https://docs.google.com/forms/d/1rMxRW0GImOqitsOu2UilqGt6nikmSDNlt5t7iTCcqRg/viewform?usp=send_form](Google Form)
+https://docs.google.com/forms/d/1rMxRW0GImOqitsOu2UilqGt6nikmSDNlt5t7iTCcqRg/viewform?usp=send_form
 
 ##Group Photo
 ![Group Photo](http://de.iplantcollaborative.org/dl/d/CE5CF954-4D3C-4009-B1AF-B8B11B58235A/Group shot with rainbow cat.png)
