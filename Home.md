@@ -10,6 +10,7 @@ Meet in the hotel lobby at 8:30am to get a ride to go over to the lab<br>
 * [Communication channels](#communication)
 * [Workshop goals](#goals)
 * [Before the workshop](#before)
+* [Materials developed](#materials)
 * [Logistics](#logistics)
 * [Meeting agenda](agenda)
 * [Remote participation](remote)
@@ -32,6 +33,17 @@ The goals of the workshop are to:
 - Develop the teaching materials for that each module with the learning objective and assessment incorporated, using the workshop dataset
 - If all content can't be developed, which is likely, have a clear set of issues for follow-up work on each module
 - Develop an assessment framework for Data Carpentry that the Genomics lessons will also use
+
+### <a name="materials">Materials</a>
+For the Genomics Data Carpentry workshop, we have developed modules in
+<a href="https://github.com/datacarpentry/organization-genomics>Data organization and management</a>
+<a href=https://github.com/datacarpentry/knowyourdata-genomics>Working with genomics file types</a>
+<a href=https://github.com/datacarpentry/shell-genomics>Introduction to the command line</a>
+<a href=https://github.com/datacarpentry/cloud-genomics>Using cloud computing for genomics</a>
+<a href=https://github.com/datacarpentry/wrangling-genomics>Data wrangling and processing</a>
+<a href=https://github.com/datacarpentry/R-genomics>R for data analysis and visualization</a>
+
+
 
 ### <a name="before">Before the workshop</a>
 
@@ -163,4 +175,3 @@ https://docs.google.com/forms/d/1rMxRW0GImOqitsOu2UilqGt6nikmSDNlt5t7iTCcqRg/vie
 ##Group Photo
 ![Group Photo](http://de.iplantcollaborative.org/dl/d/CE5CF954-4D3C-4009-B1AF-B8B11B58235A/Group shot with rainbow cat.png)
 [Without the cat](http://de.iplantcollaborative.org/dl/d/9D69DB98-307A-4CC0-BBBE-9E14DDE3FF9C/hackathon-photo.JPG)
-
