@@ -36,12 +36,12 @@ The goals of the workshop are to:
 
 ### <a name="materials">Materials</a>
 For the Genomics Data Carpentry workshop, we have developed modules in
-<a href="https://github.com/datacarpentry/organization-genomics>Data organization and management</a>
-<a href=https://github.com/datacarpentry/knowyourdata-genomics>Working with genomics file types</a>
-<a href=https://github.com/datacarpentry/shell-genomics>Introduction to the command line</a>
-<a href=https://github.com/datacarpentry/cloud-genomics>Using cloud computing for genomics</a>
-<a href=https://github.com/datacarpentry/wrangling-genomics>Data wrangling and processing</a>
-<a href=https://github.com/datacarpentry/R-genomics>R for data analysis and visualization</a>
+[https://github.com/datacarpentry/organization-genomics](Data organization and management)
+[https://github.com/datacarpentry/knowyourdata-genomics](Working with genomics file types)
+[https://github.com/datacarpentry/shell-genomics](Introduction to the command line)
+[https://github.com/datacarpentry/cloud-genomics](Using cloud computing for genomics)
+[https://github.com/datacarpentry/wrangling-genomics](Data wrangling and processing)
+[https://github.com/datacarpentry/R-genomics](R for data analysis and visualization)
 
 
 
