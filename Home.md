@@ -35,13 +35,14 @@ The goals of the workshop are to:
 - Develop an assessment framework for Data Carpentry that the Genomics lessons will also use
 
 ### <a name="materials">Materials</a>
+
 For the Genomics Data Carpentry workshop, we have developed modules in
-[https://github.com/datacarpentry/organization-genomics](Data organization and management)
-[https://github.com/datacarpentry/knowyourdata-genomics](Working with genomics file types)
-[https://github.com/datacarpentry/shell-genomics](Introduction to the command line)
-[https://github.com/datacarpentry/cloud-genomics](Using cloud computing for genomics)
-[https://github.com/datacarpentry/wrangling-genomics](Data wrangling and processing)
-[https://github.com/datacarpentry/R-genomics](R for data analysis and visualization)
+* [Data organization and management](https://github.com/datacarpentry/organization-genomics)
+* [Working with genomics file types](https://github.com/datacarpentry/knowyourdata-genomics)
+* [Introduction to the command line](https://github.com/datacarpentry/shell-genomics)
+* [Using cloud computing for genomics](https://github.com/datacarpentry/cloud-genomics)
+* [Data wrangling and processing](https://github.com/datacarpentry/wrangling-genomics)
+* [R for data analysis and visualization](https://github.com/datacarpentry/R-genomics)
 
 
 
